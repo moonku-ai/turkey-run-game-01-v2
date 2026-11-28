@@ -1,8 +1,8 @@
 # Turkey Trot 2: Feast Night Escape
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-turkey--run--game--01-orange)](https://make.fun/bounty/turkey-run-game-01)
-[![make.fun](https://img.shields.io/badge/built%20for-make.fun-blue)](https://make.fun)
-[![make.fun](https://img.shields.io/badge/entry-turkey--run--game--01-green)](https://make.fun/bounty/turkey-run-game-01)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/moonku-ai/turkey-run-game-01-v2/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/moonku-ai/turkey-run-game-01-v2/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 A Thanksgiving stealth-escape game. You are the turkey. The farmer, his dog,
 and the chef are all hungry. Collect the corn in each room, slip past the
