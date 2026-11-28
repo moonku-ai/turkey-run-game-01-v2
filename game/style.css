@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  background: #241a12;
+  color: #f7e8c9;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+}
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: #8a9a4b;
+}
+.hint {
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.85;
+  margin: 10px 0 0;
+}
